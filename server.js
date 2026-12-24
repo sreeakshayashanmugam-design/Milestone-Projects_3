@@ -9,7 +9,7 @@ const PORT = 5000;
 app.use(express.json());
 
 // 3. Connect to MongoDB
-mongoose.connect("mongodb://localhost:27017/Taskmanagement")
+mongoose.connect("mongodb+srv://demo:JssBZ6tMu0c26CgH@cluster0.bhbqaob.mongodb.net/Taskmanagement")
 .then(() => {
     console.log("MongoDB connected successfully!");
 
